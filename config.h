@@ -72,7 +72,8 @@
 /* Name of the executable */
 #define COM_NAME "COMMAND.COM"
 /* standard name of AUTOEXEC.BAT */
-#define AUTO_EXEC "\\autoexec.bat"
+#define AUTO_EXEC "\\autowyrm.bat"       /* WYRMDOS: AUTOWYRM.BAT first ... */
+#define AUTO_EXEC_OLD "\\autoexec.bat"   /* ... then AUTOEXEC.BAT */
 /* Logfile for some logging features; MUST be fully-qualified! */
 #define LOG_FILE "C:\\FreeCom.log"
 

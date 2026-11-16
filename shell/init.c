@@ -541,6 +541,8 @@ int initialize(void)
 
 		spawnAndExit = E_None;
 		autoexec = user_autoexec? user_autoexec: AUTO_EXEC;
+		if(!user_autoexec && !exist(autoexec))	/* WYRMDOS: no AUTOWYRM.BAT - AUTOEXEC.BAT */
+			autoexec = AUTO_EXEC_OLD;
 
 		showinfo = 0;
 /*		short_version(); */

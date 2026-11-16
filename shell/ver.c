@@ -57,7 +57,7 @@ const char shellver[] = FREECOM_VERSION  " - "
 #endif
 ;
 static const char shelldate[] = __DATE__ " " __TIME__;
-const char shellname[] = "FreeCom";
+const char shellname[] = "WYRM.COM (FreeCOM)";   /* WYRMDOS */
 
 #if 0
 void short_version(void)

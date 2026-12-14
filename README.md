@@ -1,3 +1,45 @@
+# WYRMDOS shell — WYRM.COM
+
+**This is the command shell of WYRMDOS**, SilverClaw Gaming's DOS for the WYRM486M. It's a fork of [FreeCOM](https://github.com/FDOS/freecom), the FreeDOS command shell.
+
+It's made by Neil at SilverClaw Gaming in Buffalo, NY: one hacker with a dream, building with help from his AI crew. Nearly everything here is FreeCOM and the FreeDOS project's work. Huge thanks to all of them.
+
+> **Where things are:** the WYRMDOS work is on the **`wyrmdos`** branch. `master` is kept as a clean copy of FreeCOM.
+
+## What's different from FreeCOM
+
+The changes are small on purpose, and every one is listed in [`WYRMDOS-CHANGES.md`](WYRMDOS-CHANGES.md):
+
+- **It ships as `WYRM.COM`** and calls itself "WYRM.COM (FreeCOM)" in `VER`.
+- **It runs `AUTOWYRM.BAT` at startup**, and falls back to `AUTOEXEC.BAT` when there isn't one. A WYRM can ship its own startup without touching a hero's AUTOEXEC.BAT.
+- **WYRMDOS build settings** in `config.h`.
+
+Everything else is FreeCOM, unchanged.
+
+## Building it
+
+The same as FreeCOM. The WYRMDOS builds are made on Linux with Open Watcom 2.0:
+
+```
+bash build.sh
+```
+
+The shell comes out as `command.com`. It goes on the disk as `WYRM.COM`, with `SHELL=C:\WYRM.COM C:\ /P` in `WYRMCFG.SYS`.
+
+## Its kernel
+
+The WYRMDOS kernel, `WYRMIO.SYS`, is our fork of the FreeDOS kernel: [SLVCLWWYRM/wyrmdos-kernel](https://github.com/SLVCLWWYRM/wyrmdos-kernel).
+
+## License
+
+GNU General Public License, version 2 (see [license](license)), the same as FreeCOM. The FreeCOM copyright notices are kept in full.
+
+---
+
+*The original FreeCOM README follows, unchanged.*
+
+---
+
 # FreeCom - The DOS Command Line Interface #
 ********************************************
 
